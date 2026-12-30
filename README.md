@@ -40,9 +40,9 @@ This project implements an **automated malaria detection system** using **Convol
 - **Scalable Design**: Easy to extend and modify
 
 ### 📊 **Dataset Analysis**
-- **Total Images**:27558
-- **Infected**:13779
-- **Parasitized**:13779
+- **Total Images**: 27,558
+- **Parasitized**: 13,779
+- **Uninfected**: 13,779
 
 ## 🏗️ Architecture
 
@@ -84,8 +84,8 @@ Global Average Pooling
 
 #### 1. **Clone or Download the Repository**
 ```bash
-git clone https://github.com/your-username/malaria-detection.git
-cd malaria-detection
+git clone https://github.com/Coder123-art/Malaria--Detection--using--Deep--Learning.git
+cd Malaria--Detection--using--Deep--Learning
 ```
 
 #### 2. **Create Virtual Environment**
@@ -230,10 +230,7 @@ dataset/
 - **Validation Split**: 20%
 
 ### **Performance Metrics**
-- **Accuracy**: >95% (typical)
-- **Precision**: High for both classes
-- **Recall**: Balanced detection
-- **F1-Score**: >0.95
+> **Evaluation status:** This README does not currently report verified, project-specific accuracy, precision, recall, or F1-score values. Add measured results from a reproducible evaluation on a held-out dataset before making performance claims.
 
 ## 🛠️ Configuration
 
